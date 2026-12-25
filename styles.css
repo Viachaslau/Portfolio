@@ -1,0 +1,130 @@
+/* General */
+body {
+  font-size: 1.25rem;
+}
+
+.container-fluid{
+  padding: 6% 6%;
+}
+
+.section-heading{
+  color: #7B1B38;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+@media (max-width: 768px){
+  .section-heading{
+    margin-top: 2rem;
+  }
+}
+.pr-container{
+  margin-top: 1rem;
+}
+
+
+/* Navigation Bar */
+
+/* nav{
+  font-size: 1.125rem;
+} */
+
+nav li:hover{
+  text-decoration: underline;
+}
+
+
+/* Title section */
+
+#title{
+  position: relative;
+  height: 72vh;
+  background-color: #E8EAE6;
+  background-image: url(images/main.jpg);
+  background-size: cover;
+  background-position: left 50% top 50%;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px){
+  #title{
+    height: 62vh;
+    background-image: url(images/mobile2.jpg);
+  }
+
+}
+
+#title .container-fluid{
+  padding-top: 1.5%;
+  padding-bottom: 0;
+}
+
+.name{
+position: absolute;
+top: 70%;
+}
+
+@media (max-width:768px){
+  .name{
+    top: 75%;
+  }
+  .name h1{
+    font-size: 2.5rem;
+  }
+}
+
+.name p{
+  font-weight: 500;
+}
+
+
+/* Buttons */
+
+.footer-button{
+  margin: 0 1rem 1rem;
+}
+
+.btn-light{
+  background-color: #E8EAE6;
+}
+
+.btn:hover{
+  opacity: 0.8;
+}
+
+
+/* Skills section */
+#skills {
+   background-color: #c9c9cb;
+}
+
+/* Experience section */
+.carousel-centered {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.carousel-control-prev {
+  filter: invert(100%);
+  left: -15%;
+}
+
+.carousel-control-next {
+  filter: invert(100%);
+  right: -15%;
+}
+
+/* Projects' section */
+#projects{
+  background-color: #c9c9cb;
+}
+
+/* Contact section */
+#contacts{
+  background-color: #797A7E;
+}
+
+#contacts a{
+  display:block;
+  line-height: 2.5rem;
+  text-decoration: none;
+}
